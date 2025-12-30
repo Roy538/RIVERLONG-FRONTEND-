@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="400" height="100" viewBox="0 0 400 100" role="img" aria-label="nanofleet wordmark">
+
+  <style>
+    .brand {
+      font-family: "Montserrat", "Poppins", "Helvetica Neue", Arial, sans-serif;
+      font-weight: 500;
+      fill: #283593;
+      letter-spacing: 3px;
+    }
+  </style>
+
+  <rect width="100%" height="100%" fill="none" />
+
+  <!-- Centered wordmark -->
+  <text x="50%" y="50%"
+        class="brand"
+        font-size="60"
+        text-anchor="middle"
+        dominant-baseline="middle">
+    NANOFLEET
+  </text>
+
+</svg>
+
